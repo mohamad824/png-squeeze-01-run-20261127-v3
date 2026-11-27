@@ -1,5 +1,9 @@
 # png-squeeze-01-run-20261127 — entry v3
 
+[![make.fun](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/png-squeeze-01-run-20261127-v3/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/png-squeeze-01-run-20261127-v3/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+
 Lossless PNG recompressor for 1280×720 screenshots. One program, Node 22
 stdlib only, no network, no clock, no environment-dependent behaviour:
 every budget is a fixed amount of work, so two runs write byte-identical
